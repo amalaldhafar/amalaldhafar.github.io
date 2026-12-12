@@ -369,6 +369,10 @@ table.fu .pc .meter{margin-top:4px}
       <span class="chip">الأداء العام <b class="num">79%</b> — التقدم</span>
       <span class="chip">الخطة محدَّثة حتى <b class="num">2026/12/06</b></span>
     </div>
+    <div class="credit" style="margin-top:14px;font-size:13px;line-height:1.9;opacity:.9">
+      <div>صياغة الخطة التشغيلية: فريق التميز</div>
+      <div>تصميم وتنفيذ الصفحة التفاعلية للخطة التشغيلية: وكيلة الشؤون التعليمية / أمل إبراهيم الظفر</div>
+    </div>
   </div>
 </header>
 
@@ -536,6 +540,7 @@ function card(p){
    + kv('الدعم الخارجي',p.ext) + kv('شواهد الإنجاز',p.evid) + '</dl>' + evBlock(p);
 }
 function evBlock(p){
+  return ''; /* حُذف صندوق «الشواهد المسجّلة» من بطاقات البرامج */
   if(!LIVE) return '';
   const items = evItems(p.id), done = (EV[p.id]||{}).done;
   return '<div class="evbox" id="evbox-'+p.id+'">'
